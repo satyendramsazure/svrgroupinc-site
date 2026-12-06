@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 372 436" width="372" height="436" role="img" aria-labelledby="waste-management-title">
+  <title id="waste-management-title">Waste Management: a recycling bin with gold arrows beside sorted cans</title>
+  <defs>
+    <radialGradient id="waste-management-bg" cx="50%" cy="34%" r="75%">
+      <stop offset="0" stop-color="#3A3529"/>
+      <stop offset=".45" stop-color="#26241F"/>
+      <stop offset="1" stop-color="#1F1F1D"/>
+    </radialGradient>
+    <radialGradient id="waste-management-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#B0935C" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#B0935C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="waste-management-top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3B3A35"/>
+      <stop offset="1" stop-color="#2C2B27"/>
+    </linearGradient>
+    <linearGradient id="waste-management-cream" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F6F4EF"/>
+      <stop offset=".55" stop-color="#E7E2D9"/>
+      <stop offset="1" stop-color="#CFC8BC"/>
+    </linearGradient>
+    <linearGradient id="waste-management-goldv" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D9BE85"/>
+      <stop offset="1" stop-color="#8C7240"/>
+    </linearGradient>
+    <linearGradient id="waste-management-goldh" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D9BE85"/>
+      <stop offset=".5" stop-color="#B0935C"/>
+      <stop offset="1" stop-color="#6E5A33"/>
+    </linearGradient>
+    <linearGradient id="waste-management-inkh" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4A4840"/>
+      <stop offset=".5" stop-color="#2E2D29"/>
+      <stop offset="1" stop-color="#1A1917"/>
+    </linearGradient>
+    <radialGradient id="waste-management-goldr" cx="35%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#F0DDB0"/>
+      <stop offset=".35" stop-color="#D9BE85"/>
+      <stop offset=".75" stop-color="#B0935C"/>
+      <stop offset="1" stop-color="#8C7240"/>
+    </radialGradient>
+    <filter id="waste-management-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
+    <filter id="waste-management-softer" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+  </defs>
+  <rect width="372" height="436" fill="url(#waste-management-bg)"/>
+  <ellipse cx="186" cy="200" rx="170" ry="150" fill="url(#waste-management-glow)"/>
+  <g fill="none" stroke="#F6F4EF" stroke-opacity=".06">
+    <circle cx="186" cy="196" r="118"/>
+    <circle cx="186" cy="196" r="164"/>
+  </g>
+  <ellipse cx="186" cy="408" rx="101.67999999999999" ry="16" fill="#000" opacity=".55" filter="url(#waste-management-soft)"/>
+  <path d="M62 300 L186 362 L186 382 L62 320 Z" fill="#24231F"/>
+  <path d="M186 362 L310 300 L310 320 L186 382 Z" fill="#1A1917"/>
+  <path d="M186 238 L310 300 L186 362 L62 300 Z" fill="url(#waste-management-top)"/>
+  <path d="M62 300 L186 238 L310 300" fill="none" stroke="#B0935C" stroke-opacity=".7" stroke-width="1.6"/>
+  <path d="M62 300 L186 362 L310 300" fill="none" stroke="#D9BE85" stroke-opacity=".9" stroke-width="1.6"/>
+  <path d="M62 320 L186 382 L310 320" fill="none" stroke="#B0935C" stroke-opacity=".25" stroke-width="1"/><ellipse cx="184.8" cy="293.2" rx="74" ry="28" fill="#000" opacity="0.55" filter="url(#waste-management-softer)"/><ellipse cx="195.3" cy="326.4" rx="40" ry="15" fill="#000" opacity="0.45" filter="url(#waste-management-softer)"/><path d="M142.6 293.8 L184.1 314.6 L184.1 222.6 L142.6 201.8 Z" fill="#E7E2D9"/><path d="M225.7 293.8 L184.1 314.6 L184.1 222.6 L225.7 201.8 Z" fill="#CFC8BC"/><path d="M184.1 181 L225.7 201.8 L184.1 222.6 L142.6 201.8 Z" fill="#F6F4EF"/><path d="M142.6 201.8 L184.1 222.6 L225.7 201.8" fill="none" stroke="#B0935C" stroke-width="1.2" stroke-linejoin="round"/><path d="M136.4 201.8 L184.1 225.7 L184.1 215.7 L136.4 191.8 Z" fill="#B0935C"/><path d="M231.9 201.8 L184.1 225.7 L184.1 215.7 L231.9 191.8 Z" fill="#8C7240"/><path d="M184.1 167.9 L231.9 191.8 L184.1 215.7 L136.4 191.8 Z" fill="#D9BE85"/><path d="M136.4 191.8 L184.1 215.7 L231.9 191.8" fill="none" stroke="#D9BE85" stroke-width="1.2" stroke-linejoin="round"/><path d="M169.9 192.4 L183.5 199.2 L183.5 193.2 L169.9 186.4 Z" fill="#B0935C"/><path d="M195.9 193 L183.5 199.2 L183.5 193.2 L195.9 187 Z" fill="#8C7240"/><path d="M182.3 180.2 L195.9 187 L183.5 193.2 L169.9 186.4 Z" fill="#D9BE85"/><path d="M169.9 186.4 L183.5 193.2 L195.9 187" fill="none" stroke="#D9BE85" stroke-width="1.2" stroke-linejoin="round"/><g transform="matrix(1 .5 0 -1 170.5 307.8)"><circle cx="-7.1" cy="50" r="27" fill="#1F1F1D" fill-opacity=".85"/><path d="M10.3 54.7 A18 18 0 0 1 -10.3 67.7" fill="none" stroke="#D9BE85" stroke-width="3.2" stroke-linecap="round"/><path d="M-11.1 72.5 L-16.2 66.7 L-9.4 63 Z" fill="#D9BE85"/><path d="M-19.9 62.7 A18 18 0 0 1 -20.9 38.4" fill="none" stroke="#D9BE85" stroke-width="3.2" stroke-linecap="round"/><path d="M-24.6 35.3 L-17.1 33.8 L-17.2 41.5 Z" fill="#D9BE85"/><path d="M-11.8 32.6 A18 18 0 0 1 9.8 43.8" fill="none" stroke="#D9BE85" stroke-width="3.2" stroke-linecap="round"/><path d="M14.3 42.2 L11.8 49.5 L5.3 45.5 Z" fill="#D9BE85"/></g><path d="M197.9 286.1 L197.9 316.1 A7.9 3.9 0 0 0 213.7 316.1 L213.7 286.1 Z" fill="#B0935C"/><ellipse cx="205.8" cy="286.1" rx="7.9" ry="3.9" fill="#D9BE85" stroke="#8C7240" stroke-width="1.2"/><path d="M196.7 305.1 L196.7 329.1 A7.9 3.9 0 0 0 212.5 329.1 L212.5 305.1 Z" fill="#CFC8BC"/><ellipse cx="204.6" cy="305.1" rx="7.9" ry="3.9" fill="#F6F4EF" stroke="#B0935C" stroke-width="1.2"/><path d="M170.7 296 L170.7 326 A7.9 3.9 0 0 0 186.5 326 L186.5 296 Z" fill="#8C7240"/><ellipse cx="178.6" cy="296" rx="7.9" ry="3.9" fill="#D9BE85" stroke="#8C7240" stroke-width="1.2"/><path d="M286 118 C306 96 334 100 340 108 C330 130 304 138 286 118 Z" fill="url(#waste-management-goldv)"/><path d="M288 118 C304 112 320 108 336 108" fill="none" stroke="#8C7240" stroke-width="1.4"/><path d="M84 144 Q84 150 90 150 Q84 150 84 156 Q84 150 78 150 Q84 150 84 144 Z" fill="#D9BE85" opacity="0.8"/><path d="M312 227.5 Q312 232 316.5 232 Q312 232 312 236.5 Q312 232 307.5 232 Q312 232 312 227.5 Z" fill="#D9BE85" opacity="0.5"/>
+</svg>

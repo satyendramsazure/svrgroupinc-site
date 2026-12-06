@@ -14,6 +14,7 @@ export const SECTORS = {
   ecommerce: 'E-commerce',
   consumer: 'Consumer',
   civic: 'Civic',
+  'waste-management': 'Waste Management',
   other: 'Other',
 };
 const SUBJECTS = ['General enquiry', 'Partnership', 'Investor relations', 'Careers', 'Media'];

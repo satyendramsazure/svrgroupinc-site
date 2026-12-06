@@ -1,7 +1,7 @@
 // Generates static sector detail pages into site/sectors/.
 // Run:  node tools/build-sectors.mjs
 // Sectors follow the group's startup/brand categories (AI & Enterprise, Fintech, AgriTech,
-// Mobility, E-commerce, Consumer, Civic). Edit SECTORS below, then re-run this script.
+// Mobility, E-commerce, Consumer, Civic, Waste Management). Edit SECTORS below, then re-run this script.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -26,12 +26,13 @@ const DAY = [
   { time: '4 PM', moment: 'Shop', sector: 'ecommerce' },
   { time: '7 PM', moment: 'Engage', sector: 'civic' },
   { time: '9 PM', moment: 'Family', sector: 'consumer' },
+  { time: '10 PM', moment: 'Recycle', sector: 'waste-management' },
 ];
 
 // Roadmap
 const ROADMAP = {
   foundation: { n: '01', name: 'Foundation', text: 'Lead lines in AgriTech, Fintech, E-commerce and Consumer.' },
-  expansion: { n: '02', name: 'Expansion', text: 'Scale AI & Enterprise, Mobility and Civic.' },
+  expansion: { n: '02', name: 'Expansion', text: 'Scale AI & Enterprise, Mobility, Civic and Waste Management.' },
 };
 
 // Sectors = the group's startup/brand categories. Each brand is listed under exactly one sector.
@@ -88,10 +89,18 @@ const SECTORS = [
   {
     slug: 'civic', n: '07', short: 'Civic', title: 'Civic', img: 'civic', photo: 'internet',
     alt: 'Illustration: a pillared civic hall with a gold roof',
-    tagline: 'Platforms for informed citizens and cleaner communities.',
-    focus: ['Civic information & engagement', 'Public & community digital platforms', 'Recycling & circular waste'],
-    sdgs: ['11', '12', '16'], pair: 'ai-enterprise', roadmap: 'expansion',
-    ventures: ['PoliticalGuru.com', 'Bharatham', 'ReCyclO'],
+    tagline: 'Platforms for informed citizens and engaged communities.',
+    focus: ['Civic information & engagement', 'Public & community digital platforms', 'Citizen services & participation'],
+    sdgs: ['11', '16'], pair: 'waste-management', roadmap: 'expansion',
+    ventures: ['PoliticalGuru.com', 'Bharatham'],
+  },
+  {
+    slug: 'waste-management', n: '08', short: 'Waste Management', title: 'Waste Management', img: 'waste-management', photo: 'essentials',
+    alt: 'Illustration: a recycling bin with gold arrows beside sorted cans',
+    tagline: 'Collection, recycling and reuse that keep communities clean.',
+    focus: ['Recycling & material recovery', 'Household & community waste collection', 'Circular products from recovered materials'],
+    sdgs: ['11', '12'], pair: 'civic', roadmap: 'expansion',
+    ventures: ['ReCyclO'],
   },
 ];
 

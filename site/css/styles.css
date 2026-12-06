@@ -303,7 +303,7 @@ p { margin: 0; }
 .stat dt { font-size: .88rem; font-weight: 700; letter-spacing: .08em; color: var(--on-dark-soft); }
 
 /* 03 Timeline */
-.timeline { display: grid; grid-template-columns: repeat(8, 1fr); position: relative; }
+.timeline { display: grid; grid-template-columns: repeat(9, 1fr); position: relative; }
 .timeline li { position: relative; padding-top: 3.6rem; padding-right: .75rem; }
 .timeline time { position: absolute; top: 0; font-size: .72rem; font-weight: 700; letter-spacing: .06em; color: var(--gold-dark); }
 .timeline li::before { content: ""; position: absolute; left: 0; top: 1.55rem; width: 18px; height: 18px; border-radius: 50%; background: var(--charcoal); z-index: 1; transition: transform var(--dur-fade) var(--ease), box-shadow var(--dur-fade); }

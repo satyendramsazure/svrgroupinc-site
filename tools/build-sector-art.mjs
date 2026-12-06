@@ -460,10 +460,53 @@ function civic() {
   return svg(id, 'Civic: a pillared civic hall with a gold roof', platform(id) + s);
 }
 
+// ---------- Waste Management: a recycling bin with gold chasing arrows beside sorted cans ----------
+/** Draw in the vertical plane y = yPlane (the visible "left" face): u in px along x, v in px upward. */
+const facePlane = (yPlane, inner) => {
+  const [tx, ty] = P(0, yPlane, 0);
+  return `<g transform="matrix(1 .5 0 -1 ${f(tx)} ${f(ty)})">${inner}</g>`;
+};
+
+function recycleMark(cu, cv, r) {
+  // Three arcs, each ending in an arrowhead, chasing around a circle
+  let s = '';
+  for (let k = 0; k < 3; k++) {
+    const a0 = (k * 120 + 15) * Math.PI / 180, a1 = (k * 120 + 100) * Math.PI / 180;
+    const p0 = [cu + r * Math.cos(a0), cv + r * Math.sin(a0)], p1 = [cu + r * Math.cos(a1), cv + r * Math.sin(a1)];
+    s += `<path d="M${f(p0[0])} ${f(p0[1])} A${r} ${r} 0 0 1 ${f(p1[0])} ${f(p1[1])}" fill="none" stroke="${C.goldLight}" stroke-width="3.2" stroke-linecap="round"/>`;
+    // Arrowhead pointing along the tangent at p1
+    const t = [-Math.sin(a1), Math.cos(a1)], n = [Math.cos(a1), Math.sin(a1)], L = 6;
+    const tip = [p1[0] + t[0] * L, p1[1] + t[1] * L];
+    s += `<path d="M${f(p1[0] + n[0] * L * .8)} ${f(p1[1] + n[1] * L * .8)} L${f(tip[0])} ${f(tip[1])} L${f(p1[0] - n[0] * L * .8)} ${f(p1[1] - n[1] * L * .8)} Z" fill="${C.goldLight}"/>`;
+  }
+  return s;
+}
+
+function wasteManagement() {
+  const id = 'waste-management';
+  let s = contact(id, -0.12, -0.1, 74, 28, 0.55) + contact(id, 0.5, 0.35, 40, 15, 0.45);
+  // Bin body, slightly tapered look via a darker band, and a lid with a handle
+  s += box(-0.45, -0.42, 0.22, 0.25, 0, 92, FACES.cream, C.gold);
+  s += box(-0.5, -0.47, 0.27, 0.3, 92, 102, FACES.gold, C.goldLight);
+  s += box(-0.22, -0.16, 0.0, 0.04, 102, 108, FACES.gold, C.goldLight);
+  // Recycling mark on the front (y = 0.25) face
+  s += facePlane(0.25, `<circle cx="${f(-0.115 * 62)}" cy="50" r="27" fill="${C.ink}" fill-opacity=".85"/>` + recycleMark(-0.115 * 62, 50, 18));
+  // Sorted cans and a crushed bottle at the front right
+  s += cyl(0.42, 0.1, 0.09, 0, 30, { top: C.goldLight, side: C.gold, edge: C.goldDeep });
+  s += cyl(0.62, 0.32, 0.09, 0, 24, { top: C.cream, side: C.cream3, edge: C.gold });
+  s += cyl(0.36, 0.48, 0.09, 0, 30, { top: C.goldLight, side: C.goldDeep, edge: C.goldDeep });
+  // A leaf drifting above, for the circular / green story
+  s += `<path d="M286 118 C306 96 334 100 340 108 C330 130 304 138 286 118 Z" fill="url(#${id}-goldv)"/>`;
+  s += `<path d="M288 118 C304 112 320 108 336 108" fill="none" stroke="${C.goldDeep}" stroke-width="1.4"/>`;
+  s += sparkle(84, 150, 6) + sparkle(312, 232, 4.5, 0.5);
+  return svg(id, 'Waste Management: a recycling bin with gold arrows beside sorted cans', platform(id) + s);
+}
+
 // ---------- Build ----------
 // File names match the sector slugs in tools/build-sectors.mjs
 const scenes = {
   'ai-enterprise': technology, fintech, agritech: food, mobility, ecommerce, consumer: essentials, civic,
+  'waste-management': wasteManagement,
 };
 mkdirSync(outDir, { recursive: true });
 for (const [name, make] of Object.entries(scenes)) {
