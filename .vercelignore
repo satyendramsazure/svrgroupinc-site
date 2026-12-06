@@ -1,0 +1,14 @@
+# Not part of the deployed site
+plans/
+screenshots/
+.claude/
+server/node_modules/
+server/outbox/
+server/.env
+server/.env.*
+!server/.env.example
+# Local secrets created by `vercel link` / `vercel env pull`
+.env
+.env.*
+*.log
+backup-before-sectors/

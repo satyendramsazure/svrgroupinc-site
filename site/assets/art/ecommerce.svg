@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 372 436" width="372" height="436" role="img" aria-labelledby="ecommerce-title">
+  <title id="ecommerce-title">E-commerce: stacked parcels beside a gold shopping bag</title>
+  <defs>
+    <radialGradient id="ecommerce-bg" cx="50%" cy="34%" r="75%">
+      <stop offset="0" stop-color="#3A3529"/>
+      <stop offset=".45" stop-color="#26241F"/>
+      <stop offset="1" stop-color="#1F1F1D"/>
+    </radialGradient>
+    <radialGradient id="ecommerce-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#B0935C" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#B0935C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ecommerce-top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3B3A35"/>
+      <stop offset="1" stop-color="#2C2B27"/>
+    </linearGradient>
+    <linearGradient id="ecommerce-cream" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F6F4EF"/>
+      <stop offset=".55" stop-color="#E7E2D9"/>
+      <stop offset="1" stop-color="#CFC8BC"/>
+    </linearGradient>
+    <linearGradient id="ecommerce-goldv" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D9BE85"/>
+      <stop offset="1" stop-color="#8C7240"/>
+    </linearGradient>
+    <linearGradient id="ecommerce-goldh" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D9BE85"/>
+      <stop offset=".5" stop-color="#B0935C"/>
+      <stop offset="1" stop-color="#6E5A33"/>
+    </linearGradient>
+    <linearGradient id="ecommerce-inkh" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4A4840"/>
+      <stop offset=".5" stop-color="#2E2D29"/>
+      <stop offset="1" stop-color="#1A1917"/>
+    </linearGradient>
+    <radialGradient id="ecommerce-goldr" cx="35%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#F0DDB0"/>
+      <stop offset=".35" stop-color="#D9BE85"/>
+      <stop offset=".75" stop-color="#B0935C"/>
+      <stop offset="1" stop-color="#8C7240"/>
+    </radialGradient>
+    <filter id="ecommerce-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
+    <filter id="ecommerce-softer" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+  </defs>
+  <rect width="372" height="436" fill="url(#ecommerce-bg)"/>
+  <ellipse cx="186" cy="200" rx="170" ry="150" fill="url(#ecommerce-glow)"/>
+  <g fill="none" stroke="#F6F4EF" stroke-opacity=".06">
+    <circle cx="186" cy="196" r="118"/>
+    <circle cx="186" cy="196" r="164"/>
+  </g>
+  <ellipse cx="186" cy="408" rx="101.67999999999999" ry="16" fill="#000" opacity=".55" filter="url(#ecommerce-soft)"/>
+  <path d="M62 300 L186 362 L186 382 L62 320 Z" fill="#24231F"/>
+  <path d="M186 362 L310 300 L310 320 L186 382 Z" fill="#1A1917"/>
+  <path d="M186 238 L310 300 L186 362 L62 300 Z" fill="url(#ecommerce-top)"/>
+  <path d="M62 300 L186 238 L310 300" fill="none" stroke="#B0935C" stroke-opacity=".7" stroke-width="1.6"/>
+  <path d="M62 300 L186 362 L310 300" fill="none" stroke="#D9BE85" stroke-opacity=".9" stroke-width="1.6"/>
+  <path d="M62 320 L186 382 L310 320" fill="none" stroke="#B0935C" stroke-opacity=".25" stroke-width="1"/><ellipse cx="179.8" cy="284.5" rx="70" ry="26" fill="#000" opacity="0.55" filter="url(#ecommerce-softer)"/><ellipse cx="232.5" cy="295.4" rx="40" ry="15" fill="#000" opacity="0.45" filter="url(#ecommerce-softer)"/><ellipse cx="186" cy="315.5" rx="52" ry="20" fill="#000" opacity="0.5" filter="url(#ecommerce-softer)"/><path d="M143.8 282.6 L179.8 300.6 L179.8 254.6 L143.8 236.6 Z" fill="#E7E2D9"/><path d="M214.5 283.3 L179.8 300.6 L179.8 254.6 L214.5 237.3 Z" fill="#CFC8BC"/><path d="M178.6 219.3 L214.5 237.3 L179.8 254.6 L143.8 236.6 Z" fill="#F6F4EF"/><path d="M143.8 236.6 L179.8 254.6 L214.5 237.3" fill="none" stroke="#CFC8BC" stroke-width="1.2" stroke-linejoin="round"/><g transform="translate(0 -46.3) matrix(62 31 -62 31 186 300)"><path d="M-0.3 -0.5 V0.06 M-0.62 -0.2 H-0.04" stroke="#B0935C" stroke-width="3" vector-effect="non-scaling-stroke"/></g><path d="M161.8 291.6 L161.8 245.6" fill="none" stroke="#B0935C" stroke-width="3"/><path d="M197.2 291.9 L197.2 245.9" fill="none" stroke="#8C7240" stroke-width="3"/><path d="M158.7 236.6 L181 247.8 L181 219.8 L158.7 208.6 Z" fill="#E7E2D9"/><path d="M202.1 237.3 L181 247.8 L181 219.8 L202.1 209.3 Z" fill="#CFC8BC"/><path d="M179.8 198.1 L202.1 209.3 L181 219.8 L158.7 208.6 Z" fill="#F6F4EF"/><path d="M158.7 208.6 L181 219.8 L202.1 209.3" fill="none" stroke="#CFC8BC" stroke-width="1.2" stroke-linejoin="round"/><g transform="translate(0 -74.3) matrix(62 31 -62 31 186 300)"><path d="M-0.3 -0.4 V-0.06 M-0.5 -0.2 H-0.14" stroke="#B0935C" stroke-width="3" vector-effect="non-scaling-stroke"/></g><path d="M169.9 242.2 L169.9 214.2" fill="none" stroke="#B0935C" stroke-width="3"/><path d="M191.6 242.5 L191.6 214.5" fill="none" stroke="#8C7240" stroke-width="3"/><path d="M214.5 293.2 L238.1 305 L238.1 243 L214.5 231.2 Z" fill="#B0935C"/><path d="M254.2 296.9 L238.1 305 L238.1 243 L254.2 234.9 Z" fill="#8C7240"/><path d="M230.6 223.1 L254.2 234.9 L238.1 243 L214.5 231.2 Z" fill="#D9BE85"/><path d="M214.5 231.2 L238.1 243 L254.2 234.9" fill="none" stroke="#D9BE85" stroke-width="1.2" stroke-linejoin="round"/><path d="M219.5 233.7 C219.5 203.7 233.1 210.5 233.1 240.5" fill="none" stroke="#8C7240" stroke-width="3" stroke-linecap="round"/><path d="M157.5 315.5 L186 329.8 L186 295.8 L157.5 281.5 Z" fill="#E7E2D9"/><path d="M214.5 315.5 L186 329.8 L186 295.8 L214.5 281.5 Z" fill="#CFC8BC"/><path d="M186 267.2 L214.5 281.5 L186 295.8 L157.5 281.5 Z" fill="#F6F4EF"/><path d="M157.5 281.5 L186 295.8 L214.5 281.5" fill="none" stroke="#CFC8BC" stroke-width="1.2" stroke-linejoin="round"/><g transform="translate(0 -34.3) matrix(62 31 -62 31 186 300)"><path d="M0.3 0.02 V0.48 M0.02 0.3 H0.48" stroke="#B0935C" stroke-width="3" vector-effect="non-scaling-stroke"/></g><path d="M171.7 322.6 L171.7 288.6" fill="none" stroke="#B0935C" stroke-width="3"/><path d="M200.3 322.6 L200.3 288.6" fill="none" stroke="#8C7240" stroke-width="3"/><path d="M292 114 Q292 120 298 120 Q292 120 292 126 Q292 120 286 120 Q292 120 292 114 Z" fill="#D9BE85" opacity="0.8"/><path d="M84 135.5 Q84 140 88.5 140 Q84 140 84 144.5 Q84 140 79.5 140 Q84 140 84 135.5 Z" fill="#D9BE85" opacity="0.5"/><path d="M150 88.5 Q150 92 153.5 92 Q150 92 150 95.5 Q150 92 146.5 92 Q150 92 150 88.5 Z" fill="#D9BE85" opacity="0.6"/>
+</svg>

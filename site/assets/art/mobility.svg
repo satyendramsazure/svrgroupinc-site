@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 372 436" width="372" height="436" role="img" aria-labelledby="mobility-title">
+  <title id="mobility-title">Mobility: a car on a route marked with gold waypoints</title>
+  <defs>
+    <radialGradient id="mobility-bg" cx="50%" cy="34%" r="75%">
+      <stop offset="0" stop-color="#3A3529"/>
+      <stop offset=".45" stop-color="#26241F"/>
+      <stop offset="1" stop-color="#1F1F1D"/>
+    </radialGradient>
+    <radialGradient id="mobility-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#B0935C" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#B0935C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mobility-top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3B3A35"/>
+      <stop offset="1" stop-color="#2C2B27"/>
+    </linearGradient>
+    <linearGradient id="mobility-cream" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F6F4EF"/>
+      <stop offset=".55" stop-color="#E7E2D9"/>
+      <stop offset="1" stop-color="#CFC8BC"/>
+    </linearGradient>
+    <linearGradient id="mobility-goldv" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D9BE85"/>
+      <stop offset="1" stop-color="#8C7240"/>
+    </linearGradient>
+    <linearGradient id="mobility-goldh" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D9BE85"/>
+      <stop offset=".5" stop-color="#B0935C"/>
+      <stop offset="1" stop-color="#6E5A33"/>
+    </linearGradient>
+    <linearGradient id="mobility-inkh" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4A4840"/>
+      <stop offset=".5" stop-color="#2E2D29"/>
+      <stop offset="1" stop-color="#1A1917"/>
+    </linearGradient>
+    <radialGradient id="mobility-goldr" cx="35%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#F0DDB0"/>
+      <stop offset=".35" stop-color="#D9BE85"/>
+      <stop offset=".75" stop-color="#B0935C"/>
+      <stop offset="1" stop-color="#8C7240"/>
+    </radialGradient>
+    <filter id="mobility-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
+    <filter id="mobility-softer" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+  </defs>
+  <rect width="372" height="436" fill="url(#mobility-bg)"/>
+  <ellipse cx="186" cy="200" rx="170" ry="150" fill="url(#mobility-glow)"/>
+  <g fill="none" stroke="#F6F4EF" stroke-opacity=".06">
+    <circle cx="186" cy="196" r="118"/>
+    <circle cx="186" cy="196" r="164"/>
+  </g>
+  <ellipse cx="186" cy="408" rx="101.67999999999999" ry="16" fill="#000" opacity=".55" filter="url(#mobility-soft)"/>
+  <path d="M62 300 L186 362 L186 382 L62 320 Z" fill="#24231F"/>
+  <path d="M186 362 L310 300 L310 320 L186 382 Z" fill="#1A1917"/>
+  <path d="M186 238 L310 300 L186 362 L62 300 Z" fill="url(#mobility-top)"/>
+  <path d="M62 300 L186 238 L310 300" fill="none" stroke="#B0935C" stroke-opacity=".7" stroke-width="1.6"/>
+  <path d="M62 300 L186 362 L310 300" fill="none" stroke="#D9BE85" stroke-opacity=".9" stroke-width="1.6"/>
+  <path d="M62 320 L186 382 L310 320" fill="none" stroke="#B0935C" stroke-opacity=".25" stroke-width="1"/><g transform="translate(0 -0.5) matrix(62 31 -62 31 186 300)"><path d="M-0.85 0.55 C-0.3 0.6 -0.2 -0.75 0.85 -0.55" fill="none" stroke="#B0935C" stroke-opacity=".75" stroke-width="2" stroke-dasharray="6 6" vector-effect="non-scaling-stroke"/><circle cx="-0.85" cy="0.55" r=".05" fill="#D9BE85"/><circle cx="0.85" cy="-0.55" r=".05" fill="#D9BE85"/></g><ellipse cx="186" cy="300" rx="112" ry="40" fill="#000" opacity="0.55" filter="url(#mobility-softer)"/><g transform="matrix(1 .5 0 -1 207.1 289.5)"><circle cx="-26" cy="16" r="17" fill="#1A1917" stroke="#8C7240" stroke-width="1.5" vector-effect="non-scaling-stroke"/><circle cx="-26" cy="16" r="7.7" fill="#B0935C"/></g><g transform="matrix(1 .5 0 -1 207.1 289.5)"><circle cx="26" cy="16" r="17" fill="#1A1917" stroke="#8C7240" stroke-width="1.5" vector-effect="non-scaling-stroke"/><circle cx="26" cy="16" r="7.7" fill="#B0935C"/></g><path d="M117.8 274 L212 321.1 L212 288.1 L117.8 241 Z" fill="#E7E2D9"/><path d="M254.2 300 L212 321.1 L212 288.1 L254.2 267 Z" fill="#CFC8BC"/><path d="M160 219.9 L254.2 267 L212 288.1 L117.8 241 Z" fill="#F6F4EF"/><path d="M117.8 241 L212 288.1 L254.2 267" fill="none" stroke="#B0935C" stroke-width="1.2" stroke-linejoin="round"/><path d="M142.6 250.9 L184.8 272 L184.8 240 L142.6 218.9 Z" fill="#2E2D29"/><path d="M222 253.4 L184.8 272 L184.8 240 L222 221.4 Z" fill="#21201D"/><path d="M179.8 200.3 L222 221.4 L184.8 240 L142.6 218.9 Z" fill="#3E3D38"/><path d="M142.6 218.9 L184.8 240 L222 221.4" fill="none" stroke="#D9BE85" stroke-width="1.2" stroke-linejoin="round"/><path d="M117.8 255 L212 302.1" fill="none" stroke="#B0935C" stroke-width="1.6"/><path d="M148.8 230 L177.3 244.3" fill="none" stroke="#F6F4EF" stroke-opacity=".35" stroke-width="2"/><g transform="matrix(1 .5 0 -1 164.9 310.5)"><circle cx="-26" cy="16" r="17" fill="#1A1917" stroke="#8C7240" stroke-width="1.5" vector-effect="non-scaling-stroke"/><circle cx="-26" cy="16" r="7.7" fill="#B0935C"/></g><g transform="matrix(1 .5 0 -1 164.9 310.5)"><circle cx="26" cy="16" r="17" fill="#1A1917" stroke="#8C7240" stroke-width="1.5" vector-effect="non-scaling-stroke"/><circle cx="26" cy="16" r="7.7" fill="#B0935C"/></g><ellipse cx="223.2" cy="298.5" rx="16" ry="9" fill="#D9BE85" opacity=".55" filter="url(#mobility-softer)"/><ellipse cx="223.2" cy="298.5" rx="4" ry="3" fill="#F6F4EF"/><path d="M272.8 293.3 C250.8 265.3 254.8 235.3 272.8 235.3 C290.8 235.3 294.8 265.3 272.8 293.3 Z" fill="url(#mobility-goldv)"/><circle cx="272.8" cy="253.3" r="7" fill="#1F1F1D"/><path d="M92 140 Q92 146 98 146 Q92 146 92 152 Q92 146 86 146 Q92 146 92 140 Z" fill="#D9BE85" opacity="0.8"/><path d="M300 245.5 Q300 250 304.5 250 Q300 250 300 254.5 Q300 250 295.5 250 Q300 250 300 245.5 Z" fill="#D9BE85" opacity="0.5"/>
+</svg>

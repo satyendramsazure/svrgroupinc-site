@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact &amp; Submit a Business Plan | SVR Group Inc.</title>
+  <meta name="description" content="Contact SVR Group Inc. or submit your business plan. Offices in Hyderabad, Luxembourg, Singapore and Santa Clara.">
+  <meta property="og:title" content="Contact SVR Group Inc.">
+  <meta property="og:description" content="Send a message or submit your business plan to SVR Group Inc.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.svrReady)document.documentElement.classList.add('no-reveal');},3000);</script>
+</head>
+<body class="contact-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="wordmark" aria-label="SVR Group Inc. home">SVR Group Inc.</a>
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html#purpose">Purpose</a></li>
+          <li><a href="index.html#model">Model</a></li>
+          <li><a href="index.html#sectors">Sectors</a></li>
+          <li><a href="index.html#esg">ESG</a></li>
+          <li><a href="index.html#brands">Brands</a></li>
+          <li><a href="index.html#roadmap">Roadmap</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn-gold btn-sm" aria-current="page">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="sector-hero contact-hero">
+      <div class="container">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Contact</span>
+        </nav>
+        <p class="label">Contact</p>
+        <h1>One message is all it takes.</h1>
+        <p class="sector-lede">Founders, partners and investors aligned with common-man-first businesses: tell us what you’re building, and we’ll guide you from there.</p>
+
+        <ul class="quick-contact">
+          <li>
+            <span>Email</span>
+            <a href="mailto:info@svrgroupinc.com">info@svrgroupinc.com</a>
+          </li>
+          <li>
+            <span>WhatsApp</span>
+            <a href="https://wa.me/918927999999" rel="noopener" target="_blank">+91 89279 99999</a>
+          </li>
+          <li>
+            <span>Telephone</span>
+            <a href="tel:+914048570809">040 4857 0809</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ FORMS ============ -->
+    <section class="section" id="forms">
+      <div class="container forms-layout">
+        <div class="forms-main">
+          <div class="form-tabs" role="tablist" aria-label="Choose a form">
+            <button type="button" role="tab" id="tab-message" aria-controls="panel-message" aria-selected="true">Send a message</button>
+            <button type="button" role="tab" id="tab-pitch" aria-controls="panel-pitch" aria-selected="false" tabindex="-1">Submit a business plan</button>
+          </div>
+
+          <!-- ---------- MESSAGE FORM ---------- -->
+          <!-- data-endpoint: the form handler in /server (Zoho Mail + Zoho CRM).
+               If the site and handler are hosted on different domains, use the full URL, e.g. https://forms.svrgroupinc.com/api/contact -->
+          <div class="form-panel" role="tabpanel" id="panel-message" aria-labelledby="tab-message">
+            <form class="svr-form" id="message" data-endpoint="/api/contact" novalidate>
+              <div class="form-intro">
+                <h2>Send a message</h2>
+                <p>General enquiries, partnerships and media. Fields marked <span class="req" aria-hidden="true">*</span> are required.</p>
+              </div>
+
+              <div class="field-grid">
+                <div class="field">
+                  <label for="m-name">Name <span class="req" aria-hidden="true">*</span></label>
+                  <input id="m-name" name="name" type="text" autocomplete="name" required>
+                  <p class="error" id="m-name-err"></p>
+                </div>
+                <div class="field">
+                  <label for="m-email">Email <span class="req" aria-hidden="true">*</span></label>
+                  <input id="m-email" name="email" type="email" autocomplete="email" required>
+                  <p class="error" id="m-email-err"></p>
+                </div>
+                <div class="field field-full">
+                  <label for="m-subject">Subject</label>
+                  <select id="m-subject" name="subject">
+                    <option value="General enquiry">General enquiry</option>
+                    <option value="Partnership">Partnership</option>
+                    <option value="Investor relations">Investor relations</option>
+                    <option value="Careers">Careers</option>
+                    <option value="Media">Media</option>
+                  </select>
+                </div>
+                <div class="field field-full">
+                  <label for="m-message">Message <span class="req" aria-hidden="true">*</span></label>
+                  <textarea id="m-message" name="message" rows="6" required minlength="10"></textarea>
+                  <p class="error" id="m-message-err"></p>
+                </div>
+              </div>
+
+              <div class="hp" aria-hidden="true"><label>Leave empty <input type="text" name="company_website" tabindex="-1" autocomplete="off"></label></div>
+
+              <div class="form-foot">
+                <label class="check"><input type="checkbox" name="consent" required> <span>I agree that SVR Group Inc. may store and use these details to respond to me, as described in the <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.</span></label>
+                <p class="error" id="m-consent-err"></p>
+                <button type="submit" class="btn btn-dark">Send message</button>
+              </div>
+              <div class="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <!-- ---------- PITCH FORM ---------- -->
+          <div class="form-panel" role="tabpanel" id="panel-pitch" aria-labelledby="tab-pitch">
+            <form class="svr-form" id="pitch" data-endpoint="/api/pitch" novalidate>
+              <div class="form-intro">
+                <h2>Submit your business plan</h2>
+                <p>Tell us about your company and the everyday need it serves. Fields marked <span class="req" aria-hidden="true">*</span> are required.</p>
+              </div>
+
+              <fieldset>
+                <legend><span class="num">01</span>About you</legend>
+                <div class="field-grid">
+                  <div class="field">
+                    <label for="p-first">First name <span class="req" aria-hidden="true">*</span></label>
+                    <input id="p-first" name="first_name" type="text" autocomplete="given-name" required>
+                    <p class="error"></p>
+                  </div>
+                  <div class="field">
+                    <label for="p-last">Last name</label>
+                    <input id="p-last" name="last_name" type="text" autocomplete="family-name">
+                  </div>
+                  <div class="field">
+                    <label for="p-email">Email <span class="req" aria-hidden="true">*</span></label>
+                    <input id="p-email" name="email" type="email" autocomplete="email" required>
+                    <p class="error"></p>
+                  </div>
+                  <div class="field">
+                    <label for="p-phone">Phone</label>
+                    <input id="p-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
+                  </div>
+                  <div class="field field-full">
+                    <label for="p-location">Location</label>
+                    <input id="p-location" name="location" type="text" autocomplete="address-level2" placeholder="City, country">
+                  </div>
+                </div>
+              </fieldset>
+
+              <fieldset>
+                <legend><span class="num">02</span>Your company</legend>
+                <div class="field-grid">
+                  <div class="field field-full">
+                    <label for="p-company">Company name <span class="req" aria-hidden="true">*</span></label>
+                    <input id="p-company" name="company" type="text" autocomplete="organization" required>
+                    <p class="error"></p>
+                  </div>
+                  <div class="field">
+                    <label for="p-sector">Sector <span class="req" aria-hidden="true">*</span></label>
+                    <select id="p-sector" name="sector" required>
+                      <option value="">Select a sector</option>
+                      <option value="ai-enterprise">AI &amp; Enterprise</option>
+                      <option value="fintech">Fintech</option>
+                      <option value="agritech">AgriTech</option>
+                      <option value="mobility">Mobility</option>
+                      <option value="ecommerce">E-commerce</option>
+                      <option value="consumer">Consumer</option>
+                      <option value="civic">Civic</option>
+                      <option value="other">Other</option>
+                    </select>
+                    <p class="error"></p>
+                  </div>
+                  <div class="field">
+                    <label for="p-model">Business model</label>
+                    <select id="p-model" name="business_model">
+                      <option value="">Select</option>
+                      <option>B2C</option>
+                      <option>B2B</option>
+                      <option>B2B2C</option>
+                      <option>Marketplace</option>
+                      <option>Government / public sector</option>
+                      <option>Other</option>
+                    </select>
+                  </div>
+                  <div class="field field-full">
+                    <label for="p-market">Market size</label>
+                    <input id="p-market" name="market_size" type="text" placeholder="e.g. USD 2B addressable market in India">
+                  </div>
+                  <div class="field field-full">
+                    <label for="p-founders">Founders</label>
+                    <textarea id="p-founders" name="founders" rows="3" placeholder="Name and role of each founder (up to three)"></textarea>
+                  </div>
+                </div>
+              </fieldset>
+
+              <fieldset>
+                <legend><span class="num">03</span>Your plan</legend>
+                <div class="field-grid">
+                  <div class="field field-full">
+                    <label for="p-summary">What everyday need does your business serve? <span class="req" aria-hidden="true">*</span></label>
+                    <textarea id="p-summary" name="summary" rows="5" required minlength="30" maxlength="1500" aria-describedby="p-summary-count"></textarea>
+                    <p class="hint" id="p-summary-count">0 / 1500</p>
+                    <p class="error"></p>
+                  </div>
+                  <div class="field field-full">
+                    <label for="p-deck">Business plan or pitch deck</label>
+                    <label class="file-drop" for="p-deck">
+                      <input id="p-deck" name="deck" type="file" accept=".pdf,.ppt,.pptx" aria-describedby="p-deck-hint">
+                      <span class="file-name">Choose a file or drag it here</span>
+                    </label>
+                    <p class="hint" id="p-deck-hint">PDF or PowerPoint, up to 4 MB. Larger deck? Email it to <a href="mailto:info@svrgroupinc.com">info@svrgroupinc.com</a>.</p>
+                    <p class="error"></p>
+                  </div>
+                </div>
+              </fieldset>
+
+              <div class="hp" aria-hidden="true"><label>Leave empty <input type="text" name="company_website" tabindex="-1" autocomplete="off"></label></div>
+
+              <div class="form-foot">
+                <label class="check"><input type="checkbox" name="consent" required> <span>I agree that SVR Group Inc. may store and review this submission and contact me about it, and I accept the <a href="terms.html#submissions" target="_blank" rel="noopener">submission terms</a> and <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.</span></label>
+                <p class="error"></p>
+                <button type="submit" class="btn btn-dark">Submit business plan</button>
+              </div>
+              <div class="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+
+        <!-- ---------- SIDEBAR ---------- -->
+        <aside class="forms-aside">
+          <div class="aside-card">
+            <p class="label">What we look for</p>
+            <ol class="criteria-list">
+              <li><strong>Common-man relevance</strong><span>Serves an everyday, mass-market need.</span></li>
+              <li><strong>ESG &amp; SDG fit</strong><span>Impact is measurable and improvable.</span></li>
+              <li><strong>Cross-sector synergy</strong><span>Strengthens another SVR business line.</span></li>
+              <li><strong>Sustainable economics</strong><span>Works at accessible pricing.</span></li>
+            </ol>
+            <a href="index.html#esg" class="link-arrow">Our ESG standard <span aria-hidden="true">→</span></a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ OFFICES ============ -->
+    <section class="section alt" id="offices">
+      <div class="container">
+        <header class="section-head">
+          <p class="label">Offices</p>
+          <h2>Rooted in India. Connected worldwide.</h2>
+        </header>
+        <!-- TODO: confirm each office mailbox exists (the old site's links all pointed to info@svrgroup.in) -->
+        <div class="offices-layout">
+          <!-- 3D globe (js/globe.js + vendored cobe). Decorative: the office list below carries the information. -->
+          <figure class="offices-globe" aria-hidden="true">
+            <canvas></canvas>
+            <figcaption>Drag to turn the globe</figcaption>
+          </figure>
+        <ul class="office-list">
+          <li class="reveal" data-lat="17.385" data-lng="78.4867">
+            <h3>India</h3>
+            <address>VS Office Spaces, Cyber Hills Colony,<br>Jaihind Enclave, VIP Hills, Madhapur,<br>Hyderabad 500081</address>
+            <a href="mailto:india@svrgroupinc.com">india@svrgroupinc.com</a>
+          </li>
+          <li class="reveal" data-lat="49.6116" data-lng="6.1319">
+            <h3>Luxembourg</h3>
+            <address>40, Rue Glesener<br>L-1630 Luxembourg</address>
+            <a href="mailto:luxem@svrgroupinc.com">luxem@svrgroupinc.com</a>
+          </li>
+          <li class="reveal" data-lat="1.3521" data-lng="103.8198">
+            <h3>Singapore</h3>
+            <address>3 Shenton Way, #14-03 Shenton House,<br>Opposite Singapore Exchange,<br>Singapore 068805</address>
+            <a href="mailto:singa@svrgroupinc.com">singa@svrgroupinc.com</a>
+          </li>
+          <li class="reveal" data-lat="37.3541" data-lng="-121.9552">
+            <h3>United States</h3>
+            <address>4406 Laird Circle,<br>Santa Clara, CA 95054</address>
+            <a href="mailto:usa@svrgroupinc.com">usa@svrgroupinc.com</a>
+          </li>
+        </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="wordmark">SVR Group Inc.</a>
+        <p class="footer-tag">Every Day Every Need: a multi-sector investment model for everyday living.</p>
+      </div>
+      <nav aria-label="Explore">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="index.html#purpose">Purpose</a></li>
+          <li><a href="index.html#model">Investment model</a></li>
+          <li><a href="index.html#sectors">Sectors</a></li>
+          <li><a href="index.html#roadmap">Roadmap</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Get involved">
+        <h3>Get involved</h3>
+        <ul>
+          <li><a href="contact.html">Contact us</a></li>
+          <li><a href="contact.html#pitch">Submit a business plan</a></li>
+          <li><a href="index.html#brands">Group brands</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="mailto:info@svrgroupinc.com">info@svrgroupinc.com</a></li>
+          <li><a href="tel:+918927999999">+91 89279 99999</a></li>
+          <li><a href="tel:+914048570809">040 4857 0809</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> SVR Group Inc. All rights reserved.</p>
+      <ul>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/forms.js" defer></script>
+  <script type="module" src="js/globe.js"></script>
+</body>
+</html>

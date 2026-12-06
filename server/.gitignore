@@ -1,0 +1,4 @@
+node_modules/
+.env
+# Holds submissions (personal data) when delivery fails or in dry-run mode
+outbox/

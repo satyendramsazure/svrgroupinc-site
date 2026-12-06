@@ -1,0 +1,17 @@
+{
+  "name": "svr-forms-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Form handler for svrgroupinc.com: emails submissions via Zoho Mail and creates Zoho CRM leads.",
+  "type": "module",
+  "main": "server.js",
+  "engines": {
+    "node": ">=22.9"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js"
+  },
+  "dependencies": {
+    "nodemailer": "^10.6.2"
+  }
+}

@@ -1,0 +1,6 @@
+.vercel
+.env*
+!server/.env.example
+node_modules/
+backup-before-sectors/
+*.log

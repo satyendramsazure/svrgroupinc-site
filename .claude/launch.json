@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "svr-server",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["--env-file-if-exists=server/.env", "server/server.js"],
+      "port": 8787
+    },
+    {
+      "name": "svr-site",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "5500", "--directory", "site"],
+      "port": 5500
+    }
+  ]
+}
