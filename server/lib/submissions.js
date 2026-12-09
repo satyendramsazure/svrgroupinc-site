@@ -10,7 +10,7 @@ export const SECTORS = {
   'ai-enterprise': 'AI & Enterprise',
   fintech: 'Fintech',
   agritech: 'AgriTech',
-  mobility: 'Mobility',
+  mobility: 'Green Mobility',
   ecommerce: 'E-commerce',
   consumer: 'Consumer',
   civic: 'Civic',

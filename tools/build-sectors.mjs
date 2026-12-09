@@ -1,7 +1,7 @@
 // Generates static sector detail pages into site/sectors/.
 // Run:  node tools/build-sectors.mjs
 // Sectors follow the group's startup/brand categories (AI & Enterprise, Fintech, AgriTech,
-// Mobility, E-commerce, Consumer, Civic, Waste Management). Edit SECTORS below, then re-run this script.
+// Green Mobility, E-commerce, Consumer, Civic, Waste Management). Edit SECTORS below, then re-run this script.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -32,7 +32,7 @@ const DAY = [
 // Roadmap
 const ROADMAP = {
   foundation: { n: '01', name: 'Foundation', text: 'Lead lines in AgriTech, Fintech, E-commerce and Consumer.' },
-  expansion: { n: '02', name: 'Expansion', text: 'Scale AI & Enterprise, Mobility, Civic and Waste Management.' },
+  expansion: { n: '02', name: 'Expansion', text: 'Scale AI & Enterprise, Green Mobility, Civic and Waste Management.' },
 };
 
 // Sectors = the group's startup/brand categories. Each brand is listed under exactly one sector.
@@ -63,9 +63,9 @@ const SECTORS = [
     ventures: ['Agromine AI', 'Growcery', 'SmartFarmerS', 'Good Farmer / SSM&M'],
   },
   {
-    slug: 'mobility', n: '04', short: 'Mobility', title: 'Mobility', img: 'mobility', photo: 'hero',
+    slug: 'mobility', n: '04', short: 'Green Mobility', title: 'Green Mobility', img: 'mobility', photo: 'hero',
     alt: 'Illustration: a car on a route marked with gold waypoints',
-    tagline: 'Safe, affordable ways to move people and goods.',
+    tagline: 'Clean, safe and affordable ways to move people and goods.',
     focus: ['Ride & commute services', 'Vehicle care & ownership services', 'Travel & logistics platforms'],
     sdgs: ['09', '11'], pair: 'consumer', roadmap: 'expansion',
     ventures: ['CroozE', 'UrCrGo', 'SOPS', 'CarZCarE', 'HooLaLaA', 'DiSco AiR'],
@@ -124,13 +124,14 @@ const header = `
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a href="../index.html" class="wordmark" aria-label="SVR Group Inc. home">SVR Group Inc.</a>
+      <a href="../index.html" class="wordmark" aria-label="SVR Group Inc. home"><img src="../assets/brand/logo.png" alt="" width="36" height="36">SVR Group Inc.</a>
       <nav class="main-nav" id="main-nav" aria-label="Main">
         <ul>
           <li><a href="../index.html#purpose">Purpose</a></li>
           <li><a href="../index.html#model">Model</a></li>
           <li><a href="../index.html#sectors" aria-current="true">Sectors</a></li>
           <li><a href="../index.html#esg">ESG</a></li>
+          <li><a href="../sdgs.html">SDGs</a></li>
           <li><a href="../index.html#brands">Brands</a></li>
           <li><a href="../index.html#roadmap">Roadmap</a></li>
         </ul>
@@ -146,7 +147,7 @@ const footer = `
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
-        <a href="../index.html" class="wordmark">SVR Group Inc.</a>
+        <a href="../index.html" class="wordmark"><img src="../assets/brand/logo.png" alt="" width="36" height="36">SVR Group Inc.</a>
         <p class="footer-tag">Every Day Every Need: a multi-sector investment model for everyday living.</p>
       </div>
       <nav aria-label="Sectors">
@@ -214,6 +215,8 @@ function page(s, i) {
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/styles.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/brand/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
   <script>${VT_HEAD_SCRIPT}</script>
 </head>
 <body class="sector-page">
@@ -232,7 +235,7 @@ ${header}
           <p class="sector-lede">${esc(s.tagline)}</p>
           <ul class="sector-meta">
             <li><span>In the day</span>${moments.map((m) => `${m.time} · ${esc(m.moment)}`).join('<br>')}</li>
-            <li><span>SDGs</span>${s.sdgs.map((g) => `SDG ${g}`).join(' · ')}</li>
+            <li><span>SDGs</span>${s.sdgs.map((g) => `<a href="../sdgs.html#sdg-${g}">SDG ${g}</a>`).join(' · ')}</li>
             ${phase ? `<li><span>Roadmap</span>${phase.n} · ${phase.name}</li>` : ''}
           </ul>
         </div>

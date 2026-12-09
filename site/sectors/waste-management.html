@@ -13,6 +13,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/styles.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/brand/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
   <script>(function(){var d=document.documentElement;d.classList.add('js');setTimeout(function(){if(!window.svrReady)document.documentElement.classList.add('no-reveal');},3000);addEventListener('pagereveal',function(e){var vt=e.viewTransition;if(!vt){d.classList.add('direct-load');return;}d.classList.add('vt-arrive');document.querySelectorAll('.reveal').forEach(function(el){var r=el.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)el.classList.add('is-visible');});vt.ready.then(function(){var p=document.querySelector('.sector-photo');if(!p)return;var old='::view-transition-old('+getComputedStyle(p).viewTransitionName+')';var morph=document.getAnimations().some(function(a){return a.effect&&a.effect.pseudoElement===old;});if(!morph)d.classList.add('direct-load');}).catch(function(){d.classList.add('direct-load');});vt.finished.finally(function(){d.classList.remove('vt-arrive');});});})();</script>
 </head>
 <body class="sector-page">
@@ -20,13 +22,14 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a href="../index.html" class="wordmark" aria-label="SVR Group Inc. home">SVR Group Inc.</a>
+      <a href="../index.html" class="wordmark" aria-label="SVR Group Inc. home"><img src="../assets/brand/logo.png" alt="" width="36" height="36">SVR Group Inc.</a>
       <nav class="main-nav" id="main-nav" aria-label="Main">
         <ul>
           <li><a href="../index.html#purpose">Purpose</a></li>
           <li><a href="../index.html#model">Model</a></li>
           <li><a href="../index.html#sectors" aria-current="true">Sectors</a></li>
           <li><a href="../index.html#esg">ESG</a></li>
+          <li><a href="../sdgs.html">SDGs</a></li>
           <li><a href="../index.html#brands">Brands</a></li>
           <li><a href="../index.html#roadmap">Roadmap</a></li>
         </ul>
@@ -51,7 +54,7 @@
           <p class="sector-lede">Collection, recycling and reuse that keep communities clean.</p>
           <ul class="sector-meta">
             <li><span>In the day</span>10 PM · Recycle</li>
-            <li><span>SDGs</span>SDG 11 · SDG 12</li>
+            <li><span>SDGs</span><a href="../sdgs.html#sdg-11">SDG 11</a> · <a href="../sdgs.html#sdg-12">SDG 12</a></li>
             <li><span>Roadmap</span>02 · Expansion</li>
           </ul>
         </div>
@@ -87,7 +90,7 @@
         <ol class="timeline timeline-sector reveal">
           <li><a href="consumer.html"><time>6 AM</time><h3>Wake</h3><p>Consumer</p></a></li>
           <li><a href="agritech.html"><time>7 AM</time><h3>Eat</h3><p>AgriTech</p></a></li>
-          <li><a href="mobility.html"><time>8 AM</time><h3>Commute</h3><p>Mobility</p></a></li>
+          <li><a href="mobility.html"><time>8 AM</time><h3>Commute</h3><p>Green Mobility</p></a></li>
           <li><a href="ai-enterprise.html"><time>10 AM</time><h3>Work</h3><p>AI &amp; Enterprise</p></a></li>
           <li><a href="fintech.html"><time>1 PM</time><h3>Pay</h3><p>Fintech</p></a></li>
           <li><a href="ecommerce.html"><time>4 PM</time><h3>Shop</h3><p>E-commerce</p></a></li>
@@ -181,7 +184,7 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
-        <a href="../index.html" class="wordmark">SVR Group Inc.</a>
+        <a href="../index.html" class="wordmark"><img src="../assets/brand/logo.png" alt="" width="36" height="36">SVR Group Inc.</a>
         <p class="footer-tag">Every Day Every Need: a multi-sector investment model for everyday living.</p>
       </div>
       <nav aria-label="Sectors">
@@ -190,7 +193,7 @@
           <li><a href="ai-enterprise.html">AI &amp; Enterprise</a></li>
           <li><a href="fintech.html">Fintech</a></li>
           <li><a href="agritech.html">AgriTech</a></li>
-          <li><a href="mobility.html">Mobility</a></li>
+          <li><a href="mobility.html">Green Mobility</a></li>
         </ul>
       </nav>
       <nav aria-label="More sectors">
