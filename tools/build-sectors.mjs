@@ -167,7 +167,7 @@ ${SECTORS.slice(4).map((s) => `          <li><a href="${s.slug}.html">${esc(s.sh
         <ul>
           <!-- TODO: confirm official contact email and phone -->
           <li><a href="mailto:info@svrgroupinc.com">info@svrgroupinc.com</a></li>
-          <li><a href="tel:+918927999999">+91 89279 99999</a></li>
+          <li><a href="tel:+917799793456">+91 77997 93456</a></li>
           <li><a href="https://www.svrgroupinc.com">www.svrgroupinc.com</a></li>
         </ul>
       </div>
